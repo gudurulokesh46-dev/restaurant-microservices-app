@@ -1,0 +1,20 @@
+# Java / Maven / IDE
+target/
+*.class
+*.log
+.classpath
+.project
+.settings/
+.sts4/
+.idea/
+.vscode/
+
+# Node
+node_modules/
+dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+bin/
